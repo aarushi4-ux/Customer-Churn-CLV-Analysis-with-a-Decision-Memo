@@ -52,8 +52,8 @@ def find_default_csv() -> Path | None:
     candidates = [
         DEFAULT_LOCAL_CSV,
         Path(__file__).resolve().parent / "WA_Fn-UseC_-Telco-Customer-Churn.csv",
-        Path(__file__).resolve().parent / "data" / "WA_Fn-UseC_-Telco-Customer-Churn.csv",
-        Path(r"C:\Users\Admin\Desktop\vscode\crp_proj\WA_Fn-UseC_-Telco-Customer-Churn.csv"),
+        Path(__file__).resolve().parent / "dataset" / "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+        Path(r"C:\Users\Admin\Desktop\vscode\crp_proj\dataset\WA_Fn-UseC_-Telco-Customer-Churn.csv"),
     ]
     for p in candidates:
         if p.exists():
