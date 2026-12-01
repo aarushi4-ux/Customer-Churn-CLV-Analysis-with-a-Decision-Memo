@@ -233,12 +233,6 @@ crp_proj/
 ├── telecom_dw.db
 ├── retention_dashboard.png
 ├── high_risk_retention_action_list.csv
-│
-└── run1/
-    ├── Telecom_Customer_Churn_Analytics_Capstone-v2.ipynb
-    ├── telecom_dw.db
-    ├── retention_dashboard.png
-    └── high_risk_retention_action_list.csv
 ```
 
 ## 7. Technology Stack
